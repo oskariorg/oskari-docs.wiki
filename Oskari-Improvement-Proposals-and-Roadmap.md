@@ -1,4 +1,4 @@
-Oskari Improvement Proposals should be added as GitHub Issues and they can be further described by creating a page under this section.
+Oskari Improvement Proposals should be added as pages into the Wiki and linked here under appropriate headline.
 
 ## Under discussion
 
