@@ -1,6 +1,6 @@
 ## DRAFT Roadmap - will be elaborated
 Oskari Improvement Proposals should be added as pages into the Wiki and linked here under appropriate headline.
-Note: This page has been created on 4th November 2016 and will be only a list until the roadmap items are elaborated on separate pages.
+Note: This page has been created on 4th November 2016 and will be a list until the roadmap items are elaborated on separate pages by responsible parties.
 
 ## Under discussion
 * Oskari 2.0 new architecture, e.g. code restructuring, version negotiation for RPC, minification improvements
