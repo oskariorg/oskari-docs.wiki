@@ -12,6 +12,7 @@ Note: This page has been created on 4th November 2016 and will be only a list un
 * Extension of the _New Thematic maps_ capabilities
 
 ## Completed and/or Scheduled for Release
+* User Registration module
 * Support for Open311 Feedback APIs in Embedded maps
 * New Search bundle, where search channels can be configured to a WFS API
 * _New Thematic maps_ section with support for a number of data sources
