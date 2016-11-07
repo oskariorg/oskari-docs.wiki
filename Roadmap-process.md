@@ -10,9 +10,9 @@
 * Trusted developers can also be granted commit rights to the repository
 
 ## Individual developers
-* Familiarize yourself with the license terms
-* Individual developers can inform a bug or contribution first by emailing the developer list or Oskari slack
-* Agree on contribution (sign a Oskari contributor contract)
+* Familiarize yourself with the [license terms](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
+* Individual developers can inform a bug or contribution first by emailing the developer list by joining [Oskari Slack](https://oskari.slack.com/)
+* Agree on contribution (sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
 * Sign in to GitHub and Fork oskari, oskari-server or oskari-liferay on GitHub
 * Notify the developers of your contribution
 
