@@ -9,4 +9,12 @@ Other information regarding Oskari can be found at following locations:
 + https://oskari.slack.com - Slack instant messaging; credentials can be obtained by email from oskari (at) nls.fi
 + [http://verkosto.oskari.org](http://verkosto.oskari.org) - website for the Finnish Oskari community (in Finnish)
 + [http://oskari.org/trello](http://oskari.org/trello) - Trello board for the Finnish Oskari community (in Finnish)
++ Twitter @oskari.org
++ IRC: #Oskari on the freenode network
 
+
+Oskari.org is a Open Source platform for bringing maps near to your customers.
+Oskari users: Public sector, private sector, entrepreneurs
+First version was published in 2011
+Owner: Oskari network
+Producer and financier of the first version: National Land Survey of Finland
