@@ -1,2 +1,0 @@
-# Project Steering Committee - DRAFT
-
