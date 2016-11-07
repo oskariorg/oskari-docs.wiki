@@ -5,7 +5,7 @@
 * Oskari Network member has an intent to add a feature to the roadmap.
 * Oskari Network member communicates with other members of the Network via [Oskari Slack](https://oskari.slack.com/)  (or email list when available) about the change to gauge interest and determine who else is committed to making it happen. 
 * Oskari Network member creates a feature specification on Oskari wiki on Github 
-* Oskari Network member finds a committer on the Project Steering Committee to shepherd the roadmap item through the [Oskari Improvement Proposals in GitHub (OSIP)](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)
+* Oskari Network member finds a committer on the [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) to shepherd the roadmap item through the [Oskari Improvement Proposals in GitHub (OSIP)](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)
 * Integration of the feature is decided by the Project Steering Committee
 * Trusted developers can also be granted commit rights to the repository
 
