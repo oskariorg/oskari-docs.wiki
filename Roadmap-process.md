@@ -1,6 +1,10 @@
 # Roadmap process - how to contribute - DRAFT
 
-## Oskari Network members
+Oskari software is developed in parallel projects maintained by the Project owners. The development is based on jointly created architectural vision described in the Roadmap. 
+
+The source code provided by the Project owners will be integrated into the core Oskari software if suitable. The development projects document the created source code with good codes of conduct, so that the reuse of the code is fluent. The Integrator checks the documentation during the integration. 
+
+## Oskari Network members / Project owners (WHICH ONE?)
 
 * [Oskari Network member](http://verkosto.oskari.org/oskari-verkosto/jasenet/) has an intent to add a feature to the roadmap.
 * Oskari Network member communicates with other members of the Network via [Oskari Slack](https://oskari.slack.com/)  (or email list when available) about the change to gauge interest and determine who else is committed to making it happen. 
