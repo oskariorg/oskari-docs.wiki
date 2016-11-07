@@ -14,7 +14,9 @@ Other information regarding Oskari can be found at following locations:
 
 
 Oskari.org is a Open Source platform for bringing maps near to your customers.
+
 Oskari users: Public sector, private sector, entrepreneurs
-First version was published in 2011
-Owner: Oskari network
-Producer and financier of the first version: National Land Survey of Finland
+
+First version was published in 2011 by National Land Survey of Finland
+
+Current owner is Oskari Network
