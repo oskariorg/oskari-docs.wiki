@@ -1,6 +1,6 @@
-# Roadmap process - how to contribute - DRAFT
+# Roadmap process - DRAFT
 
-Oskari software is developed in parallel projects maintained by the Project owners. The development is based on jointly created architectural vision described in the Roadmap. 
+Oskari software is developed in parallel projects maintained by the Project owners. The development is based on jointly created architectural vision described in the [Roadmap](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap). 
 
 The source code provided by the Project owners will be integrated into the core Oskari software if suitable. The development projects document the created source code with good codes of conduct, so that the reuse of the code is fluent. The Integrator checks the documentation during the integration. 
 
