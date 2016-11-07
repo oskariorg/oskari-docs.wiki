@@ -10,6 +10,7 @@ Owners of the development projects (clients). Current [Steering group] (http://v
 * Coordinator (is chosen annually by the Steering group)
 * 1-2 Oskari Network members who are elected annually in the Oskari Network day to represent the Network one year at a time.
 * Project owners 
+
 ### Steering Group tasks
 * decide about the activities of the Network
 * take care of the development of the collaboration
