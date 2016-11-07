@@ -35,10 +35,10 @@ Owners of the development projects (clients). Current [Steering group] (http://v
 Project owners are members of the Oskari Network who have also signed an [Integration contract] (http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Integraatiosopimus_20140129.pdf) with the Coordinator. 
 
 ## Coordinator (Product manager)
-Coordinator is the guardian of the interests of both Project owners and Network. Coordinator is chosen annually by the Oskari Steering Group and acts as the secretary of the Group. Coordinator thrives to ensure a stable software development with the current resources and guards the openness of the processes. Coordinator is responsible for the procurement processes involving the integration work . Procurement is done under authorization of the Steering group. Coordinator for Oskari in 2016: National Land Survey of Finaland, GI Centre: Jani Kylmäaho, Inkeri Lantta, oskari@nls.fi 
+Coordinator is the guardian of the interests of both Project owners and Network. Coordinator is chosen annually by the Oskari Steering Group and acts as the secretary of the Group. Coordinator thrives to ensure a stable software development with the current resources and guards the openness of the processes. Coordinator is responsible for the procurement processes involving the integration work . Procurement is done under authorization of the Steering group. Coordinator and Integrator manages together the development line. Coordinator updates the backlog of the software integration. Coordinator for Oskari in 2016: National Land Survey of Finaland, GI Centre: Jani Kylmäaho, Inkeri Lantta, oskari@nls.fi 
 
 ## Integrator (Technical administrator)
-Integrator makes sure the openness is properly fulfilled. The chosen Integrator is responsible for the programming, testing, version management, documentation and support needed for the integration.
+Integrator makes sure the openness is properly fulfilled. The chosen Integrator is responsible for the programming, testing, version management, documentation and support needed for the integration. Integrator completes and divides the tasks if needed and schedules the tasks and decides in which version the new feature will be released.
 
 ##Project Steering Committee (former Architectual group)
 Technical group for Oskari developers and users instructs and guides Oskari development from architectural point of view. It also makes sure that Oskari core is properly maintained. The Committee meets 3-4 times a year.  Comments for the development of Oskari are collected in the meetings.
