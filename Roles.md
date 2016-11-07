@@ -4,10 +4,27 @@
 Oskari Network is a open source development network open for all parties who have signed the [Network contract (in finnish)](http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Verkostosopimus_20140129.pdf). Members of the Oskari Network are listed [here] (http://verkosto.oskari.org/oskari-verkosto/jasenet/). The Network owns Oskari software and is responsible for its maintenance. The aims, tasks and decision making policies are described in the Network contract. Network informs its members about the software development and discusses about the goals. The members get information through Network email list and social media channels and get invited to Oskari related events by the Steering group (e.g. Network day).
 
 ## Oskari Steering Group
-Owners of the development projects (clients). Current [Steering group] (http://verkosto.oskari.org/oskari-verkosto/ohjausryhma/). The Steering Group meets at least 4 times a year and when ever necessary or requested by the Project owners. The Steering Group members:
+Owners of the development projects (clients). Current [Steering group] (http://verkosto.oskari.org/oskari-verkosto/ohjausryhma/). The Steering Group meets at least 4 times a year and when ever necessary or requested by the Project owners. All the members have a right to vote.
+
+### Steering Group members
 * Coordinator (is chosen annually by the Steering group)
 * 1-2 Oskari Network members who are elected annually in the Oskari Network day to represent the Network one year at a time.
 * Project owners 
+### Steering Group tasks
+* decide about the activities of the Network
+* take care of the development of the collaboration
+* Choosing the Coordinator annually and deciding on the support payments
+* Take care of the objectives of the software and take care of the development of architecture and roadmap
+* Responsibility to maintain the Networks communication plan and see to its implementation
+* Steering group can invite project owners to present their projects.
+
+### Steering group meetings have these issues as base agenda: 
+* member statuts
+* communication
+* ongoing projects
+* planned projects
+* roadmap related to the reference architecture
+* updated documents
 
 ## Project owners
 Project owners are members of the Oskari Network who have also signed an [Integration contract] (http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Integraatiosopimus_20140129.pdf) with the Coordinator. 
