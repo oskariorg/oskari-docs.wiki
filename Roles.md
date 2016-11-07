@@ -5,7 +5,7 @@ Oskari Network is a open source development network open for all parties who hav
 
 ## Oskari Steering Group
 Owners of the development projects (clients). Current [Steering group] (http://verkosto.oskari.org/oskari-verkosto/ohjausryhma/). The Steering Group members:
-* Coordinator (chosen annually by the Steering group
+* Coordinator (chosen annually by the Steering group)
 * 1-2 Oskari Network members who are elected annually in the Oskari Network day to represent the Network one year at a time.
 * Project owners 
 
@@ -19,7 +19,7 @@ Coordinator is the guardian of the interests of both Project owners and Network.
 Integrator makes sure the openness is properly fulfilled. The chosen Integrator is responsible for the programming, testing, version management, documentation and support needed for the integration.
 
 ##Project Steering Committee (former Architectual group)
-Technical group for Oskari developers and users instructs and guides Oskari development from architectual point of view. It also guides that Oskari core is maintained.
+Technical group for Oskari developers and users instructs and guides Oskari development from architectual point of view. It also makes sure that Oskari core is properly maintained.
 
 ## Tailoring and deployment service partners
 Development projects can organize and acquire tailoring and deployment freely. Architectural principles should be taken into account in development. 
