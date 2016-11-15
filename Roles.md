@@ -35,7 +35,35 @@ Owners of the development projects (clients). Current [Steering group] (http://v
 Project owners are members of the Oskari Network who have also signed an [Integration contract] (http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Integraatiosopimus_20140129.pdf) with the Coordinator. 
 
 ## Coordinator (Product manager)
-Coordinator is the guardian of the interests of both Project owners and Network. Coordinator is chosen annually by the Oskari Steering Group and acts as the secretary of the Group. Coordinator thrives to ensure a stable software development with the current resources and guards the openness of the processes. Coordinator is responsible for the procurement processes involving the integration work . Procurement is done under authorization of the Steering group. Coordinator and Integrator manages together the development line. Coordinator updates the backlog of the software integration. Coordinator for Oskari in 2016: National Land Survey of Finaland, GI Centre: Jani Kylmäaho, Inkeri Lantta, oskari@nls.fi 
+Coordinator is the guardian of the interests of both Project owners and Network. Coordinator is chosen annually by the Oskari Network Steering Group and acts also as the secretary of the Group. Coordinator strives to ensure a stable software development with the current resources and guards the openness of the processes. Coordinator is responsible for the procurement processes involving the integration work. Procurement is done under authorization of the Oskari Network Steering Group. Coordinator and Integrator manages together the development line. Coordinator updates the backlog of the software integration. Coordinator for Oskari in 2016: National Land Survey of Finaland, GI Centre: Jani Kylmäaho, Inkeri Lantta, oskari@nls.fi 
+
+###Tasks of the Coordinator
+
+Software development task:
+* Oskari functionalities
+* Oskari roadmap
+* Oskari project descriptions
+* Oskari architecture
+* Oskari framework design and parameters
+* Oskari integration backlog
+* Versioning, documentation and licenses, Oskari practices
+
+Taking care of the Integration work
+*Procurement processes, ordering, guidance and supervision In
+*Supervision of Integration work and prioritizing tasks
+*Following the development on the field
+*Standardisation and open source software development
+*Public sector architecture processes and framework, Public Sector recommendations
+*Spatial data infrastructure development
+
+Supporting the Network 
+*Communication
+*Development and fulfilling the procedures 
+*Acting as a secretary for the Oskari Network Steering Committee
+*Planning and preparing meetings
+*Other tasks decided by the Oskari Network Steering Group
+*Reuse followup and reporting
+*Collecting potential member fees
 
 ## Integrator (Technical administrator)
 Integrator makes sure the openness is properly fulfilled. The chosen Integrator is responsible for the programming, testing, version management, documentation and support needed for the integration. Integrator completes and divides the tasks if needed and schedules the tasks and decides in which version the new feature will be released.
