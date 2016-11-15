@@ -7,22 +7,22 @@ Oskari Network is a open source development network open for all parties who hav
 * One annual meeting
 * 3-4 developer meetings
 
-## Oskari Steering Group
+## Oskari Network Steering Group
 Owners of the development projects (clients). Current [Steering group] (http://verkosto.oskari.org/oskari-verkosto/ohjausryhma/). The Steering Group meets at least 4 times a year and when ever necessary or requested by the Project owners. All the members have a right to vote.
 
-### Steering Group members
+### Network Steering Group members
 * Coordinator (is chosen annually by the Steering group)
 * 1-2 Oskari Network members who are elected annually in the Oskari Network day to represent the Network one year at a time.
 * Project owners 
 
-### Steering Group tasks
+### Network Steering Group tasks
 * Decide about the activities of the Network
 * Take care of the development of the collaboration
 * Choose the Coordinator annually and deciding on the support payments
 * Take care of the objectives of the software and take care of the development of architecture and roadmap
 * Responsibility to maintain the Networks communication plan and see to its implementation
 
-### Steering group meetings agenda
+### Network Steering group meetings agenda
 * Member status
 * Communication
 * Ongoing projects
