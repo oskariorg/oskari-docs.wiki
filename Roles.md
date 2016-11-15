@@ -49,21 +49,21 @@ Software development task:
 * Versioning, documentation and licenses, Oskari practices
 
 Taking care of the Integration work
-*Procurement processes, ordering, guidance and supervision In
-*Supervision of Integration work and prioritizing tasks
-*Following the development on the field
-*Standardisation and open source software development
-*Public sector architecture processes and framework, Public Sector recommendations
-*Spatial data infrastructure development
+* Procurement processes, ordering, guidance and supervision In
+* Supervision of Integration work and prioritizing tasks
+* Following the development on the field
+* Standardisation and open source software development
+* Public sector architecture processes and framework, Public Sector recommendations
+* Spatial data infrastructure development
 
 Supporting the Network 
-*Communication
-*Development and fulfilling the procedures 
-*Acting as a secretary for the Oskari Network Steering Committee
-*Planning and preparing meetings
-*Other tasks decided by the Oskari Network Steering Group
-*Reuse followup and reporting
-*Collecting potential member fees
+* Communication
+* Development and fulfilling the procedures 
+* Acting as a secretary for the Oskari Network Steering Committee
+* Planning and preparing meetings
+* Other tasks decided by the Oskari Network Steering Group
+* Reuse followup and reporting
+* Collecting potential member fees
 
 ## Integrator (Technical administrator)
 Integrator makes sure the openness is properly fulfilled. The chosen Integrator is responsible for the programming, testing, version management, documentation and support needed for the integration. Integrator completes and divides the tasks if needed and schedules the tasks and decides in which version the new feature will be released.
