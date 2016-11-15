@@ -1,7 +1,13 @@
 # Roles of Oskari software - DRAFT
 
 ## Oskari Network
-Oskari Network is a open source development network open for all parties who have signed the [Network contract (in finnish)](http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Verkostosopimus_20140129.pdf). Members of the Oskari Network are listed [here] (http://verkosto.oskari.org/oskari-verkosto/jasenet/). The Network owns Oskari software and is responsible for its maintenance. The aims, tasks and decision making policies are described in the Network contract. Network informs its members about the software development and discusses about the goals. The members get information through Network email list and social media channels and get invited to Oskari related events by the Steering group (e.g. Network day). Steering group makes the major decisions on the development path. Coordinator decides on the individual changes and version management. Major changes to the interface and functionalities are discussed in the Project Steering group. 
+Oskari Network is a open source development network open for all parties who have signed the [Network contract (in finnish)](http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Verkostosopimus_20140129.pdf). Members of the Oskari Network are listed [here] (http://verkosto.oskari.org/oskari-verkosto/jasenet/). 
+
+### Responsibilities and possibilites of Oskari Network
+* The Network owns Oskari software
+* Network discusses and disseminates information about Oskari software development and goals
+* The members receive information about the development through Network email list and social media channels 
+* The members are invited to Oskari related events by the Oskari Network Steering group (e.g. Network day)
 
 ### Oskari Network meetings
 * One annual meeting
