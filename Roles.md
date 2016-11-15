@@ -18,9 +18,11 @@ Owners of the development projects (clients). Current [Steering group] (http://v
 ### Network Steering Group tasks
 * Decide about the activities of the Network
 * Take care of the development of the collaboration
-* Choose the Coordinator annually and deciding on the support payments
-* Take care of the objectives of the software and take care of the development of architecture and roadmap
+* Choose the Coordinator annually and decide on the Integration fees
+* Set up the aims for the software development
+* Take care that the roadmap and architecture of the software are being properly developed
 * Responsibility to maintain the Networks communication plan and see to its implementation
+* Organise and authorize the product management
 
 ### Network Steering group meetings agenda
 * Member status
@@ -78,10 +80,12 @@ Support for the developers
 Maintaining testing and demo environments
 * Software maintenance
 * User management
-* Integration backlog
+
+Integration backlog
 * Fleshing out tasks
 * Assessment of work amounts
-* Checking and integration of new or replacing code 
+
+Checking and integration of new or replacing code 
 * Checking if the code is based on decided architecture and principles
 * Functionalities of the user interface
 * Documentation, clarity and functionalities of the code
@@ -93,4 +97,4 @@ Maintaining testing and demo environments
 Technical group for Oskari developers and users instructs and guides Oskari development from architectural point of view. It also makes sure that Oskari core is properly maintained. The Committee meets 3-4 times a year.  Comments for the development of Oskari are collected in the meetings.
 
 ## Tailoring and deployment service partners
-Development projects can organize and acquire tailoring and deployment freely. Architectural principles should be taken into account in development. 
+Development projects can organize and acquire tailoring and deployment freely. Tasks may include modifications, deployment projects or maintanence etc.) Architectural principles should be taken into account in development. The source code should be released as open source accompanied by necessary documentation.
