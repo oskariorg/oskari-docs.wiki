@@ -49,10 +49,10 @@ Software development task:
 * Versioning, documentation and licenses, Oskari practices
 
 Taking care of the Integration work
-* Procurement processes, ordering, guidance and supervision In
+* Procurement processes, ordering, guidance and supervision
 * Supervision of Integration work and prioritizing tasks
 * Following the development on the field
-* Standardisation and open source software development
+* Standardization and open source software development
 * Public sector architecture processes and framework, Public Sector recommendations
 * Spatial data infrastructure development
 
@@ -67,6 +67,27 @@ Supporting the Network
 
 ## Integrator (Technical administrator)
 Integrator makes sure the openness is properly fulfilled. The chosen Integrator is responsible for the programming, testing, version management, documentation and support needed for the integration. Integrator completes and divides the tasks if needed and schedules the tasks and decides in which version the new feature will be released.
+
+### Tasks of the Integrator
+Support for the developers
+* Producing and developing guidance together with the Coordinator
+* Maintaining Oskari.org webpages together with the Coordinator
+* Support via chat, emails, FAQ
+* Communication with the community
+
+Maintaining testing and demo environments
+* Software maintenance
+* User management
+* Integration backlog
+* Fleshing out tasks
+* Assessment of work amounts
+* Checking and integration of new or replacing code 
+* Checking if the code is based on decided architecture and principles
+* Functionalities of the user interface
+* Documentation, clarity and functionalities of the code
+* Integration of the code into the development version (GitHub: Oskari-develop) 
+* Integration of new code to the master software (GitHub: Oskari-master) 
+* Other tasks assigned by the Coordinator
 
 ##Project Steering Committee (former Architectual group)
 Technical group for Oskari developers and users instructs and guides Oskari development from architectural point of view. It also makes sure that Oskari core is properly maintained. The Committee meets 3-4 times a year.  Comments for the development of Oskari are collected in the meetings.
