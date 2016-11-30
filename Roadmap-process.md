@@ -4,7 +4,7 @@ Oskari software is developed in parallel projects maintained by the Project owne
 
 The source code provided by the Project owners will be integrated into the core Oskari software if suitable. The development projects document the created source code with good codes of conduct, so that the reuse of the code is fluent. The Integrator checks the documentation during the integration. Oskari Project Steering Group accepts the new features to the core and maintain the Roadmap.
 
-## Project owners
+## Adding new features to Roadmap
 
 * Oskari Project owner has an intent to add a feature to the roadmap.
 * Oskari Project owner communicates with other members of the community via [Oskari Slack](https://oskari.slack.com/)  (or email list when available) about the interest to change request or new feature and determine who else is committed to making it happen. 
