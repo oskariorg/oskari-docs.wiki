@@ -1,4 +1,4 @@
-# Roles of Oskari software - DRAFT
+# Oskari Network - DRAFT
 
 ## Oskari Network
 Oskari Network is a open source development network open for all parties who have signed the [Network contract (in finnish)](http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Verkostosopimus_20140129.pdf). Members of the Oskari Network are listed [here] (http://verkosto.oskari.org/oskari-verkosto/jasenet/). 
@@ -99,7 +99,7 @@ Checking and integration of new or replacing code
 * Integration of new code to the master software (GitHub: Oskari-master) 
 * Other tasks assigned by the Coordinator
 
-##Project Steering Committee (former Architectual group)
+##[Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) (former Architectual group)
 Technical group for Oskari developers and users instructs and guides Oskari development from architectural point of view. It also makes sure that Oskari core is properly maintained. The Committee meets 3-4 times a year.  Comments for the development of Oskari are collected in the meetings.
 
 ## Tailoring and deployment service partners
