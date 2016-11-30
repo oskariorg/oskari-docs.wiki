@@ -1,5 +1,3 @@
-# Oskari Network - DRAFT
-
 ## Oskari Network
 Oskari Network is a open source development network open for all parties who have signed the [Network contract (in finnish)](http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Verkostosopimus_20140129.pdf). Members of the Oskari Network are listed [here] (http://verkosto.oskari.org/oskari-verkosto/jasenet/). 
 
