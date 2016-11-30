@@ -1,4 +1,4 @@
-# Improvment Proposal Template
+# Improvement Proposal Template
 
 ## Description
 * Technical assumptions
