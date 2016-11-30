@@ -4,6 +4,8 @@ Note: This page has been created on 4th November 2016 and will be a list until t
 
 ## Under discussion
 * Oskari 2.0 new architecture, e.g. code restructuring, version negotiation for RPC, minification improvements
+* More functionality for joining spatial and statistical data
+* Improving the New Thematic maps functionality, including introducing statistical graphs and diagrams
 * Improvements to the WMS-T Time Series visualization bundle
 * Refactoring the Map layer administration tool
 * Developing an administration bundle for Oskari portal configuration
