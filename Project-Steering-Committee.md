@@ -1,10 +1,10 @@
 # PSC tasks and rules - DRAFT
 
-Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses about the technical issues around Oskari.org in order to maintaine the software in good condition. 
+Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses about the technical issues around Oskari.org in order to maintaine the software in good condition.  When new proposals are added to the Roadmap, the PSC members are informed and discussion about the features should be active. Integration of the feature is decided by the Project Steering Committee. Trusted developers can also be granted commit rights to the repository.
 
 Oskari PCS will be compiled from active contributors, Oskari Community Members and Project owners. Anybody interested in working in Oskari PSC can become a member (see Adding members). 
 
-Oskari PSC is a steering group, a not management group. This means that the PSC’s job is to describe and decide which new features are adopted to Oskari.org core. The implementation of these features are done in separate projects. Oskari PSC also advises in issues related to Oskari development. The rules for Oskari PSC are adopted from GeoServer, GeoNode & other OSGeo projects.
+Oskari PSC is a steering group, a not a management group. This means that the PSC’s job is to describe and decide which new features are adopted to Oskari.org core. The implementation of these features are done in separate projects. Oskari PSC also advises in issues related to Oskari development. The rules for Oskari PSC are adopted from GeoServer, GeoNode & other OSGeo projects.
 
 ## Responsibilities
 
