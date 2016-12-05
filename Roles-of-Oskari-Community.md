@@ -1,9 +1,8 @@
 ## Oskari Network
 Oskari Network is a open source development network open for all parties who have signed the [Network contract (in finnish)](http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Verkostosopimus_20140129.pdf). Members of the Oskari Network are listed [here] (http://verkosto.oskari.org/oskari-verkosto/jasenet/). 
 
-### Responsibilities and possibilites of Oskari Network
+### Responsibilities of Oskari Network
 * The Network owns Oskari software
-* Network discusses and disseminates information about Oskari software development and goals
 * The members receive information about the development through Network email list and social media channels 
 * The members are invited to Oskari related events by the Oskari Network Steering group (e.g. Network day)
 
@@ -12,7 +11,7 @@ Oskari Network is a open source development network open for all parties who hav
 * 3-4 developer meetings
 
 ## Oskari Network Steering Group
-Owners of the development projects (clients). Current [Steering group] (http://verkosto.oskari.org/oskari-verkosto/ohjausryhma/). The Steering Group meets at least 4 times a year and when ever necessary or requested by the Project owners. All the members have a right to vote.
+Owners of the development projects (clients). Current [Network Steering group] (http://verkosto.oskari.org/oskari-verkosto/ohjausryhma/). The Network Steering Group meets at least 4 times a year and when ever necessary or requested by the Project owners. All the members have a right to vote.
 
 ### Network Steering Group members
 * Coordinator (is chosen annually by the Steering group)
@@ -38,7 +37,7 @@ Owners of the development projects (clients). Current [Steering group] (http://v
 * Steering group can invite project owners to present their projects.
 
 ## Project owners
-Project owners are members of the Oskari Network who have also signed an [Integration contract] (http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Integraatiosopimus_20140129.pdf) with the Coordinator. 
+Project owners are members of the Oskari Network who have also signed an [Integration contract] (http://verkosto.oskari.org/wp-content/uploads/2016/03/Oskari_Integraatiosopimus_20140129.pdf) with the Coordinator. With this signed contract, project owners will be invited to participate in Oskari Network Steering Group. 
 
 ## Coordinator (Product manager)
 Coordinator is the guardian of the interests of both Project owners and Network. Coordinator is chosen annually by the Oskari Network Steering Group and acts also as the secretary of the Group. Coordinator strives to ensure a stable software development with the current resources and guards the openness of the processes. Coordinator is responsible for the procurement processes involving the integration work. Procurement is done under authorization of the Oskari Network Steering Group. Coordinator and Integrator manages together the development line. Coordinator updates the backlog of the software integration. Coordinator for Oskari in 2016: National Land Survey of Finaland, GI Centre: Jani Kylmäaho, Inkeri Lantta, oskari@nls.fi 
@@ -97,8 +96,8 @@ Checking and integration of new or replacing code
 * Integration of new code to the master software (GitHub: Oskari-master) 
 * Other tasks assigned by the Coordinator
 
-##[Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) (former Architectual group)
-Technical group for Oskari developers and users instructs and guides Oskari development from architectural point of view. It also makes sure that Oskari core is properly maintained. The Committee meets 3-4 times a year.  Comments for the development of Oskari are collected in the meetings.
+##[Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) 
+Technical group for Oskari developers and users instructs and guides Oskari development from architectural point of view. The PSC is responsible for accepting new features to the Oskari OIPs. It also makes sure that Oskari core is properly maintained. 
 
 ## Tailoring and deployment service partners
 Development projects can organize and acquire tailoring and deployment freely. Tasks may include modifications, deployment projects or maintanence etc.) Architectural principles should be taken into account in development. The source code should be released as open source accompanied by necessary documentation.
