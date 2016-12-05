@@ -6,17 +6,17 @@ Oskari PSC is a steering group, not management group. This means that the PSC’
 
 # Responsibilities
 
-1. Discuss and decide on 
-- Oskari Roadmap and architecture with the current resources in mind
-- Develop technical standards and policies (e.g. coding and documentation standards, reactions to information security issues)
+Discuss and decide on 
+* Oskari Roadmap and architecture with the current resources in mind
+* Develop technical standards and policies (e.g. coding and documentation standards, reactions to information security issues)
 
-2. Foster suggested issues to the Roadmap:
+Foster suggested issues to the Roadmap:
 * Vote for new features
 * Guide the major development efforts of the project. This may include deciding which development efforts should receive priority when different efforts are in conflict.
 * The PSC has the right to veto any proposed development efforts.
 * A major development effort which is intended to become part of the core of Oskari can be proposed by any interested party, PSC, or non PSC. However, the effort must be approved by the PSC before it can begin.
 
-3. Formalize affiliations with external entities, like OSGeo (e.g. choose a representative in OSGeo or other networks)
+Formalize affiliations with external entities, like OSGeo (e.g. choose a representative in OSGeo or other networks)
 
 # Rules - How does PSC work?
 
