@@ -1,4 +1,4 @@
-# DRAFT
+# Voting procedure for PSC - DRAFT
 
 [OIPs](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap) should be addressed within one week of being submitted, votes take place at the subsequent online meeting (Slack / email / ohther TBD). 
 
