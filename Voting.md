@@ -1,6 +1,6 @@
 # DRAFT
 
-[OIPs](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)should be addressed within one week of being submitted, votes take place at the subsequent online meeting (Slack / email / ohther TBD). Other voting (PSC:s tasks) undergo the same voting procedure.
+[OIPs](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap) should be addressed within one week of being submitted, votes take place at the subsequent online meeting (Slack / email / ohther TBD). Other voting (PSC:s tasks) undergo the same voting procedure.
 
 Each [PSC](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) member may vote one of the following in support of the proposal:
 +1 : For
