@@ -1,3 +1,5 @@
+# DRAFT
+
 Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses about the technical issues around Oskari.org in order to maintaine the software in good condition. 
 
 Oskari PCS will be compiled from active contributors, Oskari Community Members and Project owners. Anybody interested in working in Oskari PSC can become a member (see Adding members). 
