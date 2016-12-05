@@ -56,4 +56,26 @@ All the PSC member have the equal right to vote. The Chair is the ultimate adjud
 * Anything else that might be controversial
 
 ## Members & roles
+
+Oskari PCS members should be willing to
+* commit to the Oskari development effort
+* foster new features to Oskari roadmap
+* be responsive to requests for information from fellow members
+* be able and willing to attend online and live meetings
+* act in the best interests of the project
+
+It is important to note that the PSC is not a legal entity. 
+
+### Nominees for Oskari PCS 
+
+All are welcome aboard - the PSC will be established in the first meeting on xx.xx.201x:
+
+Jussi Arpalahti, City of Helsinki
+Marko Kauppi, City of Tampere
+Hafliði Sigtryggur Magnússon, National Land Survey of Iceland
+Sami Mäkinen, National Land Survey of Finland
+xx, Dimenteq Ltd
+xx, Sito Ltd
+
+
 TBD
