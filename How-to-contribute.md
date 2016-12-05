@@ -10,5 +10,5 @@ Note! There's a difference for developing generic Oskari functionality and appli
 * Agree on contribution (sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
 * Sign in to GitHub and Fork oskari, oskari-server or oskari-liferay on GitHub
 * Notify the developers of your contribution via Slack or other means.
-* New committers will be also approved by the Oskari Project Steering Committee
+* New committers will be also approved by the Oskari [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
 
