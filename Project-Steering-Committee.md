@@ -10,6 +10,7 @@ Oskari PSC is a steering group, a not a management group. This means that the PS
 
 ### Discuss and decide on 
 * Oskari Roadmap and architecture with the current resources in mind
+* Decide on the Oskari release schedule (new features, security issues etc. can affect the decided timetable)
 * Develop technical standards and policies (e.g. coding and documentation standards, reactions to information security issues)
 
 ### Foster suggested issues to the Roadmap
