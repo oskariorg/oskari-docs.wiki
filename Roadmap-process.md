@@ -8,8 +8,8 @@ The source code provided by the Project owners will be integrated into the core 
 
 * Oskari Project owner has an intent to add a feature to the roadmap.
 * Oskari Project owner communicates with other members of the community via [Oskari Slack](https://oskari.slack.com/)  (or email list when available) about the interest to change request or new feature and determine who else is committed to making it happen. 
-* Oskari Project owner creates a feature specification on Oskari wiki under [Improvment Proposals](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)
-* Oskari Project owner finds a committer on the [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) to shepherd the roadmap item through the [Oskari Improvement Proposals in GitHub (OSIP)](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)
+* Oskari Project owner creates a feature specification on Oskari wiki under [Oskari Improvment Proposals, OIPs](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)
+* Oskari Project owner finds a committer on the [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) to shepherd the roadmap item through the [Oskari Improvement Proposals in GitHub (OIPs)](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap)
 * Integration of the feature is decided by the Project Steering Committee
 * Trusted developers can also be granted commit rights to the repository
 
