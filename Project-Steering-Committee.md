@@ -66,16 +66,16 @@ Oskari PCS members should be willing to
 
 It is important to note that the PSC is not a legal entity. 
 
-### Nominees for Oskari PCS 
+### Nominees for Oskari PCS > Change to Member when PSC is established
 
 All are welcome aboard - the PSC will be established in the first meeting on xx.xx.201x:
 
-Jussi Arpalahti, City of Helsinki
-Marko Kauppi, City of Tampere
-Hafliði Sigtryggur Magnússon, National Land Survey of Iceland
-Sami Mäkinen, National Land Survey of Finland
-xx, Dimenteq Ltd
-xx, Sito Ltd
+* Jussi Arpalahti, City of Helsinki
+* Marko Kauppi, City of Tampere
+* Hafliði Sigtryggur Magnússon, National Land Survey of Iceland
+* Sami Mäkinen, National Land Survey of Finland
+* xx, Dimenteq Ltd
+* xx, Sito Ltd
 
 
 TBD
