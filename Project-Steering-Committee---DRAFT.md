@@ -18,13 +18,32 @@ Foster suggested issues to the Roadmap:
 
 Formalize affiliations with external entities, like OSGeo (e.g. choose a representative in OSGeo or other networks)
 
+One member of the PSC is appointed Chair, who has additional responsibilities to organize regular meetings and to resolve tie votes should they occur. 
+
 # Rules - How does PSC work?
 
-##Meetings
+## Meetings
+* On-line meetings 3-4 times a year or when new features need voting
+* Developer meeting every spring, where major issues are drafted to the Roadmap
 
-##Communication methods
+## Communication methods
+* Slack
+* Email
 
-##Becoming member or stepping down
+## Becoming member or stepping down
+
+The PSC seats are non-expiring. PSC members may resign their position, or be asked to vacate their seat after a unanimous vote of no confidence from the remaining PSC members. PSC should have an odd number of members (to prevent ties in voting situations) and always at least 5 members. 
+
+### Adding members
+Any member of the PSC or Oskari community may nominate someone for committee membership at any time. Only existing PSC members may vote on new members. Nominees must receive a majority vote from existing members to be added to the PSC.
+
+### Stepping down
+Turnover within the PSC is allowed and expected as people move from one project to another or simply move on to a different role.
+
+* If for any reason a PSC member is not able to fully participate then they are free to step down. 
+* If a member is not active (e.g. no voting, mailing list, or Slack participation) for a period of two months then the PSC reserves the right to remove that member from the PSC via a motion from a PSC member and a majority vote. 
+* Likewise should a member of the PSC begin to act counter to the goals of the project as a whole on a recurring basis, a PSC member can raise a motion to remove that member from the PSC.
+* Again in this case a majority vote is required to pass the motion thus removing that member from the PSC. In both cases the PSC is then free to seek nominations to fill that position.
 
 ##Voting
 
