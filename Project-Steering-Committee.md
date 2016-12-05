@@ -1,4 +1,4 @@
-# DRAFT
+# PSC tasks and rules - DRAFT
 
 Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses about the technical issues around Oskari.org in order to maintaine the software in good condition. 
 
@@ -6,7 +6,7 @@ Oskari PCS will be compiled from active contributors, Oskari Community Members a
 
 Oskari PSC is a steering group, not management group. This means that the PSC’s job is to describe and decide which new features are adopted to Oskari.org core. The implementation of these features are done in separate projects. Oskari PSC also advises in issues related to Oskari development. The rules for Oskari PSC are adopted from GeoServer, GeoNode & other OSGeo projects.
 
-# Responsibilities
+## Responsibilities
 
 Discuss and decide on 
 * Oskari Roadmap and architecture with the current resources in mind
@@ -22,24 +22,22 @@ Formalize affiliations with external entities, like OSGeo (e.g. choose a represe
 
 One member of the PSC is appointed Chair, who has additional responsibilities to organize regular meetings and to resolve tie votes should they occur. 
 
-# Rules - How does PSC work?
+## Rules - How does PSC work?
 
-## Meetings
+### Meetings
 * On-line meetings 3-4 times a year or when new features need voting
 * Developer meeting every spring, where major issues are drafted to the Roadmap
 
-## Communication methods
+### Communication methods
 * Slack
 * Email
 
-## Becoming member or stepping down
+### Becoming member or stepping down
 
 The PSC seats are non-expiring. PSC members may resign their position, or be asked to vacate their seat after a unanimous vote of no confidence from the remaining PSC members. PSC should have an odd number of members (to prevent ties in voting situations) and always at least 5 members. 
 
-### Adding members
 Any member of the PSC or Oskari community may nominate someone for committee membership at any time. Only existing PSC members may vote on new members. Nominees must receive a majority vote from existing members to be added to the PSC.
 
-### Stepping down
 Turnover within the PSC is allowed and expected as people move from one project to another or simply move on to a different role.
 
 * If for any reason a PSC member is not able to fully participate then they are free to step down. 
@@ -47,7 +45,7 @@ Turnover within the PSC is allowed and expected as people move from one project 
 * Likewise should a member of the PSC begin to act counter to the goals of the project as a whole on a recurring basis, a PSC member can raise a motion to remove that member from the PSC.
 * Again in this case a majority vote is required to pass the motion thus removing that member from the PSC. In both cases the PSC is then free to seek nominations to fill that position.
 
-##Voting
+###Voting
 
 All the PSC member have the equal right to vote. The Chair is the ultimate adjudicator if things break down. A vote of the PSC is required in the following cases:
 
@@ -57,5 +55,5 @@ All the PSC member have the equal right to vote. The Chair is the ultimate adjud
 * Changing PSC rules and processes
 * Anything else that might be controversial
 
-# Members & roles
+## Members & roles
 TBD
