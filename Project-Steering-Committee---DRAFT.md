@@ -7,8 +7,8 @@ Oskari PSC is a steering group, not management group. This means that the PSC’
 # Responsibilities
 
 1. Discuss and decide on 
-* Oskari Roadmap and architecture with the current resources in mind
-* Develop technical standards and policies (e.g. coding and documentation standards, reactions to information security issues)
+- Oskari Roadmap and architecture with the current resources in mind
+- Develop technical standards and policies (e.g. coding and documentation standards, reactions to information security issues)
 
 2. Foster suggested issues to the Roadmap:
 * Vote for new features
