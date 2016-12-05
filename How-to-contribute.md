@@ -1,6 +1,8 @@
 # How to contribute
 
-If you are Project owner, check the [OIPs](https://github.com/nls-oskari/oskari.org/wiki/Roadmap-process). Note! There's a difference for developing generic Oskari functionality and application specific functionality. You should base your work on a released version (master branch) when creating applications, but any generic Oskari functionality should be based on the latest develop.
+If you have bigger feature requests or are Project owner, check the [OIPs](https://github.com/nls-oskari/oskari.org/wiki/Roadmap-process). 
+
+Note! There's a difference for developing generic Oskari functionality and application specific functionality. You should base your work on a released version (master branch) when creating applications, but any generic Oskari functionality should be based on the latest develop.
 
 ## Individual developers
 * Familiarize yourself with the [license terms](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
