@@ -12,7 +12,7 @@ A -1 vote must be accompanied with a detailed reason of being against.
 
 A vote is successful if there is a majority of positive votes.
 
-A vote is unanimous, if all given votes are either:
+A vote is unanimous, if all casted votes are either:
 * against it -1, or
 * votes for it +1.
 
