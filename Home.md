@@ -9,5 +9,5 @@ Oskari.org is a Open Source platform for bringing maps near to your customers. F
 + [http://www.oskari.org](http://www.oskari.org) - developer documentation and examples
 + https://oskari.slack.com - Slack instant messaging; credentials can be obtained by email from oskari (at) nls.fi
 + [http://verkosto.oskari.org](http://verkosto.oskari.org) - website for the Oskari joint development forum (in Finnish)
-+ Twitter @oskari.org
++ [Twitter @oskari.org] (https://twitter.com/oskari_org)
 
