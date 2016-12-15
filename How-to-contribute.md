@@ -5,9 +5,9 @@ If you have major feature requests or are Project owner, check the [OIPs](https:
 Note! There's a difference for developing generic Oskari functionality and application specific functionality. You should base your work on a released version (master branch) when creating applications, but any generic Oskari functionality should be based on the latest develop.
 
 ## Individual developers
-* Familiarize yourself with the [license terms](http://www.oskari.org/documentation/development/license)
+* Familiarize yourself with the [license terms](http://www.oskari.org/documentation/development/license) and architecture/development principles
 * Individual Community members can report a bug or contribution first by informing other developers by creating a GitHub issue and/or joining [Oskari Slack](https://oskari.slack.com/)
-* Agree on contribution (sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
+* Agree on contribution and sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
 * New committers will be also approved by the Oskari [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
 * Sign in to GitHub and fork oskari, oskari-server or oskari-liferay on [GitHub](https://github.com/nls-oskari)
 * Notify the developers of your contribution via Slack or other means.
