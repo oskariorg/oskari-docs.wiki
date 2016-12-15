@@ -13,7 +13,7 @@ The source code provided by the Project owners will be integrated into the core 
 * Integration of the feature is decided by the Project Steering Committee
 * Trusted developers can also be granted commit rights to the repository
 
-Each roadmap item will go through four stages:
+Each roadmap item will go through three stages:
 
 * Under discussion
 * Active
