@@ -1,7 +1,7 @@
 ## Description
-* Technical assumptions
-* Dependencies
-* Suggested implementation
+### Technical assumptions
+### Dependencies
+### Suggested implementation
 
 ## User stories
 
