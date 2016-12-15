@@ -1,6 +1,6 @@
 # Voting procedure for PSC - DRAFT
 
-[OIPs](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap) should be addressed within one week of being submitted, votes take place at the subsequent online meeting (Slack / email / ohther TBD). 
+[OIPs](https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap) should be addressed within one week of being submitted, votes take place at the subsequent online meeting (Slack / email / other TBD). 
 
 Each [PSC](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee) member may vote one of the following in support of the proposal:
 * +1 : For
@@ -27,4 +27,4 @@ A vote is unanimous, if there are either:
 
 Note that a majority of positive votes does not need to be a majority of the full PSC, just a majority of the ‘active’ PSC - defined by those present at the meeting or responding within 4 days on email. 
 
-PSC members need not sound in on every single motion, but are expected to be active
+PSC members need not sound in on every single motion, but are expected to be active.
