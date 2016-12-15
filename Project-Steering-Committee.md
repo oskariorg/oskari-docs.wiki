@@ -1,23 +1,23 @@
 # PSC tasks and rules - DRAFT
 
-Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses about the technical issues around Oskari.org in order to maintaine the software in good condition.  When new proposals are added to the Roadmap, the PSC members are informed and discussion about the features should be active. Integration of the feature is decided by the Project Steering Committee. Trusted developers can also be granted commit rights to the repository.
+Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses the technical issues around Oskari.org in order to ensure consistent maintenance of the software.  When new proposals are added to the Roadmap, the PSC members are informed and discussion on the suggested features should be active. Committing the feature is approved by the Project Steering Committee. Trusted developers can also be granted commit rights to the repository.
 
-Oskari PCS will be compiled from active contributors, Oskari Community Members and Project owners. Anybody interested in working in Oskari PSC can become a member (see Adding members). 
+Oskari PSC will be compiled from active contributors, Oskari Community Members and Project owners. Anybody interested in working in Oskari PSC can become a member (see Adding members). 
 
-Oskari PSC is a steering group, a not a management group. This means that the PSC’s job is to describe and decide which new features are adopted to Oskari.org core. The implementation of these features are done in separate projects. Oskari PSC also advises in issues related to Oskari development. The rules for Oskari PSC are adopted from GeoServer, GeoNode & other OSGeo projects.
+Oskari PSC is a steering group, a not a management group. This means that the PSC’s job is to describe and decide which new features are adopted to Oskari.org repository. The implementation of these features are done by Community members or Project owner organizations in their projects. Oskari PSC also advises in issues related to Oskari development. The rules for Oskari PSC are adopted from GeoServer, GeoNode & other OSGeo projects.
 
 ## Responsibilities
 
 ### Discuss and decide on 
-* Oskari Roadmap and architecture with the current resources in mind
-* Decide on the Oskari release schedule (new features, security issues etc. can affect the decided timetable)
+* Oskari Roadmap and architecture, considering available resources
+* Decide on the Oskari release schedule (new features, security issues etc. can affect the foreseen timetable)
 * Develop technical standards and policies (e.g. coding and documentation standards, reactions to information security issues)
 
 ### Foster suggested issues to the Roadmap
 * Vote for new features
 * Guide the major development efforts of the project. This may include deciding which development efforts should receive priority when different efforts are in conflict.
 * The PSC has the right to veto any proposed development efforts.
-* A major development effort which is intended to become part of the core of Oskari can be proposed by any interested party, PSC, or non PSC. However, the effort must be approved by the PSC before it can begin.
+* A major development effort which is intended to become part of the Oskari repository can be proposed by any interested party - PSC or non PSC. However, the effort must be approved by the PSC before it can begin.
 
 ### Other tasks
 * Formalize affiliations with external entities, like OSGeo (e.g. choose a representative in OSGeo or other networks)
@@ -26,7 +26,7 @@ Oskari PSC is a steering group, a not a management group. This means that the PS
 ## Rules - How does PSC work?
 
 ### Meetings
-* On-line meetings 3-4 times a year or when new features need voting
+* On-line meetings 4 times a year or when new features need voting
 * Developer meeting every spring, where major issues are drafted to the Roadmap
 
 ### Communication methods
@@ -35,7 +35,7 @@ Oskari PSC is a steering group, a not a management group. This means that the PS
 
 ### Becoming member or stepping down
 
-The PSC seats are non-expiring. PSC members may resign their position, or be asked to vacate their seat after a unanimous vote of no confidence from the remaining PSC members. PSC should have an odd number of members (to prevent ties in voting situations) and always at least 5 members. 
+The PSC seats are non-expiring. PSC members may resign their position, or be asked to vacate their seat after a unanimous vote of no confidence from the remaining PSC members. PSC is recommended to have an odd number of members (to prevent ties in voting situations) and always at least 5 members. 
 
 Any member of the PSC or Oskari community may nominate someone for committee membership at any time. Only existing PSC members may vote on new members. Nominees must receive a majority vote from existing members to be added to the PSC.
 
@@ -69,13 +69,14 @@ It is important to note that the PSC is not a legal entity.
 
 ### Nominees for Oskari PCS > Change to Member when PSC is established
 
-All are welcome aboard - the PSC will be established in the first meeting on xx.xx.201x:
+All are welcome aboard - the PSC will be established in the first meeting on 20.12.2016:
 
 * Jussi Arpalahti, City of Helsinki
 * Marko Kauppi, City of Tampere
-* Hafliði Sigtryggur Magnússon, National Land Survey of Iceland
-* Sami Mäkinen, National Land Survey of Finland
 * xx, Dimenteq Ltd
 * xx, Sito Ltd
+* Hafliði Sigtryggur Magnússon, National Land Survey of Iceland
+* Sami Mäkinen, National Land Survey of Finland
+* xx, National Land Survey of Finland
 
 Chair: TBD
