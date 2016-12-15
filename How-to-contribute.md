@@ -9,5 +9,5 @@ Note! There's a difference for developing generic Oskari functionality and appli
 * Individual developers can inform a bug or contribution first by informing other developers by joining [Oskari Slack](https://oskari.slack.com/)
 * Agree on contribution (sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
 * New committers will be also approved by the Oskari [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
-* Sign in to GitHub and Fork oskari, oskari-server or oskari-liferay on[GitHub](https://github.com/nls-oskari)
+* Sign in to GitHub and Fork oskari, oskari-server or oskari-liferay on [GitHub](https://github.com/nls-oskari)
 * Notify the developers of your contribution via Slack or other means.
