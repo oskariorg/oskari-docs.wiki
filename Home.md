@@ -3,7 +3,7 @@ Oskari.org is a Open Source platform for bringing maps near to your customers. F
 
 ## New features or issues to Oskari?
 * Issues / bugs with Oskari code should be reported at the [Issues](https://github.com/nls-oskari/oskari.org/issues) section. 
-* Bigger features should be described with using [Oskari Improvement Proposal Template] (https://github.com/nls-oskari/oskari.org/wiki/Improvement-Proposal-Template) as base. Before you do this, check the [Roadmap Process] (https://github.com/nls-oskari/oskari.org/wiki/Roadmap-process).
+* Bigger features should be described using [Oskari Improvement Proposal Template] (https://github.com/nls-oskari/oskari.org/wiki/Improvement-Proposal-Template) as base. Before you do this, check the [Roadmap Process] (https://github.com/nls-oskari/oskari.org/wiki/Roadmap-process).
 
 ## Other information regarding Oskari can be found at following locations:
 + [http://www.oskari.org](http://www.oskari.org) - developer documentation and examples
