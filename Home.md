@@ -2,7 +2,8 @@
 Oskari.org is a Open Source platform for bringing maps near to your customers. First version was published in 2011 by National Land Survey of Finland. From these wiki pages you can find information about [how to contribute] (https://github.com/nls-oskari/oskari.org/wiki/How-to-contribute), [Oskari Roadmap] (https://github.com/nls-oskari/oskari.org/wiki/Oskari-Improvement-Proposals-and-Roadmap) and [Roles of the Community] (https://github.com/nls-oskari/oskari.org/wiki/Roles-of-Oskari-Community).
 
 ## New features or issues to Oskari?
-Issues / bugs with Oskari code should be reported at the [Issues](https://github.com/nls-oskari/oskari.org/issues) section. Bigger features should be described with using [Oskari Imrpovement Proposal Template] as base.
+* Issues / bugs with Oskari code should be reported at the [Issues](https://github.com/nls-oskari/oskari.org/issues) section. 
+*Bigger features should be described with using [Oskari Imrpovement Proposal Template] (https://github.com/nls-oskari/oskari.org/wiki/Improvement-Proposal-Template) as base, check first the [Roadmap Process] (https://github.com/nls-oskari/oskari.org/wiki/Roadmap-process).
 
 ## Other information regarding Oskari can be found at following locations:
 + [http://www.oskari.org](http://www.oskari.org) - developer documentation and examples
