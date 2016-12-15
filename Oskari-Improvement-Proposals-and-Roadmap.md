@@ -11,7 +11,7 @@ Note: This page has been created on 4th November 2016 and will be a list until t
 * Developing an administration bundle for Oskari portal configuration
 
 ## Active
-* Main portal map to be upgraded to OpenLayers 3
+* [https://github.com/nls-oskari/oskari.org/wiki/OIP:-OpenLayers-3-for-the-main-map](https://github.com/nls-oskari/oskari.org/wiki/OIP:-OpenLayers-3-for-the-main-map)
 * Extension of the _New Thematic maps_ capabilities
 
 ## Completed and/or Scheduled for Release
