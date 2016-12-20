@@ -1,4 +1,4 @@
-# PSC tasks and rules - DRAFT
+# PSC tasks and rules
 
 Oskari Project Steering Committee (PSC) is responsible for updating Oskari Roadmap and discusses the technical issues around Oskari.org in order to ensure consistent maintenance of the software.  When new proposals are added to the Roadmap, the PSC members are informed and discussion on the suggested features should be active. Committing the feature is approved by the Project Steering Committee. Trusted developers can also be granted commit rights to the repository.
 
@@ -58,7 +58,7 @@ All the PSC member have the equal right to vote. [See voting instructions.](http
 
 ## Members & roles
 
-Oskari PCS members should be willing to
+Oskari PSC members should be willing to
 * commit to the Oskari development effort
 * foster new features to Oskari roadmap
 * be responsive to requests for information from fellow members
@@ -67,7 +67,7 @@ Oskari PCS members should be willing to
 
 It is important to note that the PSC is not a legal entity. 
 
-### Member of Oskari PCS 
+### Members of Oskari PSC 
 
 * Jussi Arpalahti
 * Marko Kauppi
