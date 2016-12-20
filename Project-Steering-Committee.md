@@ -79,4 +79,4 @@ It is important to note that the PSC is not a legal entity.
 * Tomi Lukkarinen
 * Heikki Ylitalo
 
-Chair: TBD
+Chair: Sami Mäkinen
