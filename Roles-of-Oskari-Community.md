@@ -2,7 +2,7 @@
 Oskari Community creates, develops and maintains Oskari.org, open source software for building geoportals, embedded maps and mobile maps. The Community welcomes all contributors and contributions!
 
 ###Tasks of Oskari Community
-* The Community is actively involved in developing Oskari.org, both in form of new featues and improvements as well as bug fixes to existing functionality
+* The Community is actively involved in developing Oskari.org, both in form of new features and improvements as well as bug fixes to existing functionality
 * Discusses new features and projects via Slack and an email list
 * Community members are welcome to organize and take part in Oskari related events
 
