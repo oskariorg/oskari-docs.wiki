@@ -30,7 +30,7 @@ Oskari PSC is a steering group, a not a management group. This means that the PS
 * Developer meeting every spring, where major issues are drafted to the Roadmap
 
 ### Communication methods
-Communication should be as open as possible (no private email-lists). Voting for new features should be open for the Community.
+Communication should be as open as possible (no private email-lists). Voting results for new features should be open for the Community.
 * [Oskari Slack] (https://oskari.slack.com)
 * Oskari email list (TBD)
 
