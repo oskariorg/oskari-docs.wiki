@@ -28,3 +28,5 @@ A vote is unanimous, if all casted votes are either:
 Note that a majority of positive votes does not need to be a majority of the full PSC, just a majority of the ‘active’ PSC - defined by those present at the meeting or responding within 4 days on email. 
 
 PSC members need not sound in on every single motion, but are expected to be active.
+
+Voting results should be openly presented to the Community.
