@@ -6,7 +6,7 @@ Note! There's a difference for developing generic Oskari functionality and appli
 
 ## Individual developers
 * Familiarize yourself with the [license terms](http://www.oskari.org/documentation/development/license) and architecture/development principles
-* Individual Community members can report a bug or contribution first by informing other developers by creating a [GitHub issue] (https://github.com/nls-oskari/oskari.org/issues) and/or joining [Oskari Slack](https://oskari.slack.com/)
+* Individual Community members can report a bug or contribution first by informing other developers by creating a [GitHub issue] (https://github.com/nls-oskari/oskari.org/issues) and/or joining [Oskari Slack](https://oskari.slack.com/ The codecorner-channel is a good starting point)
 * Agree on contribution and sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
 * New committers will be also approved by the Oskari [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
 * Sign in to GitHub and fork oskari, oskari-server or oskari-liferay on [GitHub](https://github.com/nls-oskari)
