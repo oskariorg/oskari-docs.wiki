@@ -1,4 +1,7 @@
 ## Description
+
+Proposed by: name/organization
+
 ### Technical assumptions
 ### Dependencies
 ### Suggested implementation
