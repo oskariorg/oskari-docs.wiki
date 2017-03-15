@@ -6,8 +6,8 @@ Note! There's a difference for developing generic Oskari functionality and appli
 
 ## Individual developers
 * Familiarize yourself with the [license terms](http://www.oskari.org/documentation/development/license) and architecture/development principles
-* Individual Community members can report a bug or contribution first by informing other developers by creating a [GitHub issue] (https://github.com/nls-oskari/oskari.org/issues) and/or joining [Oskari Slack](https://oskari.slack.com/) (The codecorner-channel in Slack is a good starting point)
-* Agree on contribution and sign a [Oskari contributor agreement](https://github.com/nls-oskari/oskari/blob/master/CLA.txt)
-* New committers will be also approved by the Oskari [Project Steering Committee](https://github.com/nls-oskari/oskari.org/wiki/Project-Steering-Committee)
-* Sign in to GitHub and fork oskari, oskari-server or oskari-liferay on [GitHub](https://github.com/nls-oskari)
+* Individual Community members can report a bug or contribution first by informing other developers by creating a [GitHub issue](https://github.com/oskariorg/oskari-docs/issues) and/or joining [Oskari Slack](https://oskari.slack.com/) (The codecorner-channel in Slack is a good starting point)
+* Agree on contribution and sign a [Oskari contributor agreement](https://github.com/oskariorg/oskari-frontend/blob/master/CLA.txt)
+* New committers will be also approved by the Oskari [Project Steering Committee](https://github.com/oskariorg/oskari-docs/wiki/Project-Steering-Committee)
+* Sign in to GitHub and fork oskari-frontend or oskari-server on [GitHub](https://github.com/oskariorg)
 * Notify the developers of your contribution via Slack or other means to make sure the feature you are going to implement is not already being implemented by some other developer.
