@@ -4,4 +4,4 @@ Oskari Roadmap is compiled of features that have a responsible party ready to im
 
 ## Oskari improvement proposals
 
-New OIPs should be added as issues. The current ones can be found here: https://github.com/oskariorg/oskari-docs/labels/oip
+New OIPs should be added as issues. The current ones can be found here: https://github.com/oskariorg/oskari-docs/issues
