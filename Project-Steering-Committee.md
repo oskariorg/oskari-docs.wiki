@@ -32,7 +32,7 @@ Oskari PSC is a steering group, a not a management group. This means that the PS
 ### Communication methods
 Communication should be as open as possible (no private email-lists). Voting results for new features should be open for the Community.
 * [Oskari Slack] (https://oskari.slack.com)
-* Oskari email list (TBD)
+* [Oskari email list] (https://lists.osgeo.org/mailman/listinfo/oskari-user)
 
 ### Becoming member or stepping down
 
@@ -47,7 +47,7 @@ Turnover within the PSC is allowed and expected as people move from one project 
 * Likewise should a member of the PSC begin to act counter to the goals of the project as a whole on a recurring basis, a PSC member can raise a motion to remove that member from the PSC.
 * Again in this case a majority vote is required to pass the motion thus removing that member from the PSC. In both cases the PSC is then free to seek nominations to fill that position.
 
-###Voting
+### Voting
 
 All the PSC member have the equal right to vote. [See voting instructions.](https://github.com/nls-oskari/oskari.org/wiki/Voting) The Chair is the ultimate adjudicator if things break down. A vote of the PSC is required in the following cases:
 
