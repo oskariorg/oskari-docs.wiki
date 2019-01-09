@@ -32,7 +32,7 @@ Oskari PSC is a steering group, a not a management group. This means that the PS
 
 ### Communication methods
 Communication should be as open as possible (no private email-lists). Voting results for new features should be open for the Community.
-* [Oskari Slack] (https://oskari.slack.com)
+* [Oskari Gitter] (https://gitter.im/oskariorg/psc)
 * [Oskari email list] (https://lists.osgeo.org/mailman/listinfo/oskari-user)
 
 ### Becoming member or stepping down
@@ -73,13 +73,19 @@ It is important to note that the PSC is not a legal entity.
 
 * Jussi Arpalahti
 * Marko Kauppi
-* Jaakko Ruutiainen
 * Tuuli Pihlajamaa
 * Hafliði Sigtryggur Magnússon
 * Sami Mäkinen
 * Timo Sallinen
 * Tomi Lukkarinen
-* Heikki Ylitalo
 * Marko Kuosmanen
 
 Chair: Sami Mäkinen
+Secretary: Sanna Jokela
+
+### Former members
+
+We would like to thank all former members of Oskari PSC for your work!
+
+* Heikki Ylitalo
+* Jaakko Ruutiainen
