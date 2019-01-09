@@ -81,6 +81,7 @@ It is important to note that the PSC is not a legal entity.
 * Marko Kuosmanen
 
 Chair: Sami Mäkinen
+
 Secretary: Sanna Jokela
 
 ### Former members
