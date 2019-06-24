@@ -4,7 +4,7 @@ Open
 
 1. Open: projects are expected to function in an open and public manner
 and include:
-   * [x] Open source license (s): MIT&EUPL, see [GitHub](https://github.com/oskariorg/oskari-frontend/blob/master/LICENSE.md)
+   * [x] Open source license (s): MIT & EUPL, see [GitHub](https://github.com/oskariorg/oskari-frontend/blob/master/LICENSE.md)
    * [x] Open communication channels: [Gitter](gitter.im/oskariorg), [OSGeo -mailing list](https://lists.osgeo.org/mailman/listinfo/oskari-user)
    * [x] Open decision making process:  See [GitHub](https://github.com/oskariorg/oskari-docs/wiki/Project-Steering-Committee)
 2. Active and healthy community:
@@ -104,7 +104,7 @@ Marketing
 with the incubation criteria listed in the OSGeo Marketing Committee’s
 Marketing Artefacts.
   * [ ] OSGeo Live - n/a
-  * [x] Logo 
+  * [x] Logo https://github.com/oskariorg/oskari-docs/blob/master/documents/Oskari_logo.pdf
 
 2. Ideally, stable version (s) of executable applications are
 bundled with appropriate distributions.
