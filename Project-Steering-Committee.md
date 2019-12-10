@@ -44,7 +44,7 @@ Any member of the PSC or Oskari community may nominate someone for committee mem
 Turnover within the PSC is allowed and expected as people move from one project to another or simply move on to a different role.
 
 * If for any reason a PSC member is not able to fully participate then they are free to step down. 
-* If a member is not active (e.g. no voting, mailing list, or Slack participation) for a period of two months then the PSC reserves the right to remove that member from the PSC via a motion from a PSC member and a majority vote. 
+* If a member is not active (e.g. no voting, mailing list, or Gitter participation) for a period of two months then the PSC reserves the right to remove that member from the PSC via a motion from a PSC member and a majority vote. 
 * Likewise should a member of the PSC begin to act counter to the goals of the project as a whole on a recurring basis, a PSC member can raise a motion to remove that member from the PSC.
 * Again in this case a majority vote is required to pass the motion thus removing that member from the PSC. In both cases the PSC is then free to seek nominations to fill that position.
 
@@ -72,12 +72,10 @@ It is important to note that the PSC is not a legal entity.
 ### Members of Oskari PSC 
 
 * Jussi Arpalahti
-* Marko Kauppi
 * Tuuli Pihlajamaa
 * Hafliði Sigtryggur Magnússon
 * Sami Mäkinen
 * Timo Sallinen
-* Tomi Lukkarinen
 * Marko Kuosmanen
 
 Chair: Sami Mäkinen
@@ -90,3 +88,5 @@ We would like to thank all former members of Oskari PSC for your work!
 
 * Heikki Ylitalo
 * Jaakko Ruutiainen
+* Tomi Lukkarinen
+* Marko Kauppi
