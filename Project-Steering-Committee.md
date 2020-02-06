@@ -77,6 +77,7 @@ It is important to note that the PSC is not a legal entity.
 * Sami Mäkinen
 * Timo Sallinen
 * Marko Kuosmanen
+* Oskari Rintamäki
 
 Chair: Sami Mäkinen
 
