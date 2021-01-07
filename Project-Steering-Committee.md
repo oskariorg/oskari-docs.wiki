@@ -80,7 +80,6 @@ It is important to note that the PSC is not a legal entity.
 
 Chair: Sami Mäkinen
 
-Secretary: Sanna Jokela
 
 ### Former members
 
