@@ -72,7 +72,6 @@ It is important to note that the PSC is not a legal entity.
 ### Members of Oskari PSC 
 
 * Jussi Arpalahti
-* Tuuli Pihlajamaa
 * Hafliði Sigtryggur Magnússon
 * Sami Mäkinen
 * Timo Sallinen
@@ -91,3 +90,4 @@ We would like to thank all former members of Oskari PSC for your work!
 * Jaakko Ruutiainen
 * Tomi Lukkarinen
 * Marko Kauppi
+* Tuuli Pihlajamaa
