@@ -72,7 +72,6 @@ It is important to note that the PSC is not a legal entity.
 ### Members of Oskari PSC 
 
 * Jussi Arpalahti
-* Hafliði Sigtryggur Magnússon
 * Sami Mäkinen
 * Timo Sallinen
 * Marko Kuosmanen
@@ -87,6 +86,7 @@ Chair: Sami Mäkinen
 
 We would like to thank all former members of Oskari PSC for your work!
 
+* Hafliði Sigtryggur Magnússon
 * Heikki Ylitalo
 * Jaakko Ruutiainen
 * Tomi Lukkarinen
